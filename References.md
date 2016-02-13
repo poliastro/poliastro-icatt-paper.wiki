@@ -1,5 +1,10 @@
 # References
 
+## Python
+
+* http://www.software.ac.uk/blog/2015-12-10-python-shakes-world-high-performance-computing-perspective-supercomputing-2015
+* https://www.reddit.com/r/Python/comments/431tsm/numba_applied_to_high_intensity_computations_a
+
 ## Open source and open development
 
 * Open Development Method
