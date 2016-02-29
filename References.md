@@ -19,3 +19,9 @@
 * Programming language and defect density http://macbeth.cs.ucdavis.edu/lang_study.pdf
 * A study on C and C++ http://alumni.cs.ucr.edu/~pamelab/icse11bhattacharya.pdf
 * CPython low defect density http://www.ciol.com/coverity-python-sets-level-quality-source-software/
+
+## Software quality
+
+* Software quality of climate models http://www.geosci-model-dev.net/5/1009/2012/gmd-5-1009-2012.pdf
+* Boisvert, Ronald F. The quality of numerical software: assessment and enhancement. Springer US, 1997.
+* A critical look at quality in large-scale simulations http://dx.doi.org/10.1109/5992.764216
