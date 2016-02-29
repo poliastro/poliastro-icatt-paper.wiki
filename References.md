@@ -18,3 +18,4 @@
 
 * Programming language and defect density http://macbeth.cs.ucdavis.edu/lang_study.pdf
 * A study on C and C++ http://alumni.cs.ucr.edu/~pamelab/icse11bhattacharya.pdf
+* CPython low defect density http://www.ciol.com/coverity-python-sets-level-quality-source-software/
