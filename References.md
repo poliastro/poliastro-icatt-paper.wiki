@@ -13,3 +13,7 @@
   - https://medium.com/@edans/goodbye-scrum-d864e3210dca#.1yhuj0qi8
 * Ziemer "The case for open source software in aeronautics"
 * InnerSource http://paypal.github.io/InnerSourceCommons/
+
+## Programming languages
+
+* Programming language and defect density http://macbeth.cs.ucdavis.edu/lang_study.pdf
