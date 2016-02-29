@@ -1,5 +1,9 @@
 # References
 
+## Lambert problem
+
+* A new algorithm and a timeline of publications http://russell.ae.utexas.edu/FinalPublications/ConferencePapers/2013Aug_HiltonHead_AAS-13-728_LambertAlgorithm.pdf
+
 ## Python
 
 * http://www.software.ac.uk/blog/2015-12-10-python-shakes-world-high-performance-computing-perspective-supercomputing-2015
