@@ -4,6 +4,7 @@
 
 * A new algorithm and a timeline of publications http://russell.ae.utexas.edu/FinalPublications/ConferencePapers/2013Aug_HiltonHead_AAS-13-728_LambertAlgorithm.pdf
 * Numerical example! http://www.amostech.com/TechnicalPapers/2011/Poster/DER.pdf
+* More numerical examples http://astrodinamica.altervista.org/ESU/chap12.htm
 
 ## Python
 
