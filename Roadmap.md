@@ -11,3 +11,43 @@ Missing bits:
 * Complete C/C++ extension examples
 * Conclusions
 * Finish slides
+
+### Benchmark plotting
+
+```python
+import json
+import pandas as pd
+import glob
+import os.path
+
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+res = {}
+for fname in glob.glob(os.path.join(".benchmarks", "Windows-CPython-3.5-64bit", "*.json")):
+    with open(fname, 'r') as fh:
+        data = json.load(fh)
+        # http://stackoverflow.com/a/19736406/554319
+        res[fname] = {b['name']: pd.Series(b['stats']['data']) for b in data['benchmarks']}
+
+sns.set(style="whitegrid", font="Computer Modern Roman")
+
+# This is a plot of all tests, for a given run, yay!
+df = pd.DataFrame(res[fname])
+sns.boxplot(df, showfliers=False, palette="PuBuGn_d")  # Last filename
+sns.despine(offset=10, trim=True)
+
+plt.show()
+
+# Let's try to reproduce the pytest-benchmark plot of the fourth test for all runs
+df = pd.DataFrame({fname: run['test_sum2d[sum1]'] for fname, run in res.items()})
+df.columns = ["Run %d" % (nn + 1) for nn in range(len(res))]
+sns.boxplot(df, showfliers=False, palette="PuBuGn_d")
+sns.despine(offset=10, trim=True)
+
+plt.gcf().autofmt_xdate()
+plt.gcf().savefig("benchmark.png")
+plt.show()
+``` 
+
+![Similar to what pytest-benchmark does](http://i.imgur.com/eyGZ9F9.png)
