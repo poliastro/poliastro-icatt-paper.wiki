@@ -28,7 +28,7 @@ for fname in glob.glob(os.path.join(".benchmarks", "Windows-CPython-3.5-64bit", 
     with open(fname, 'r') as fh:
         data = json.load(fh)
         # http://stackoverflow.com/a/19736406/554319
-        res[fname] = {b['name']: pd.Series(b['stats']['data']) for b in data['benchmarks']}
+        res[fname] = {b['name']: pd.Series(b['stats']['data']) * 1e6 for b in data['benchmarks']}
 
 sns.set(style="whitegrid", font="Computer Modern Roman")
 
@@ -42,12 +42,13 @@ plt.show()
 # Let's try to reproduce the pytest-benchmark plot of the fourth test for all runs
 df = pd.DataFrame({fname: run['test_sum2d[sum1]'] for fname, run in res.items()})
 df.columns = ["Run %d" % (nn + 1) for nn in range(len(res))]
-sns.boxplot(df, showfliers=False, palette="PuBuGn_d")
+ax = sns.boxplot(df, showfliers=False, palette="PuBuGn_d")
 sns.despine(offset=10, trim=True)
 
+ax.set(xlabel='Runs', ylabel='Time ($\mu s$)')
 plt.gcf().autofmt_xdate()
 plt.gcf().savefig("benchmark.png")
 plt.show()
 ``` 
 
-![Similar to what pytest-benchmark does](http://i.imgur.com/eyGZ9F9.png)
+![Similar to what pytest-benchmark does](http://i.imgur.com/wzN5is9.png)
