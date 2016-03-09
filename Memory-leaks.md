@@ -1,6 +1,22 @@
 Investigate this!
 
 ```
+import time
+
+import numpy as np
+
+import astropy.units as u
+
+from poliastro.bodies import Earth
+from poliastro.iod import vallado, izzo
+
+R_BASE = 1e6
+V_BASE = 1e1
+TOF_BASE = 86400.0
+
+N_CASES = 1000000
+
+
 def main():
     for ii in range(N_CASES):
         k = 3.986004362330e5
