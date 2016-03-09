@@ -42,3 +42,7 @@ Thanks to [tracemalloc](https://docs.python.org/3/library/tracemalloc.html), I t
 https://gist.github.com/Juanlu001/8efea95892494cf0e65c
 
 Worth investigating.
+
+---
+
+It has nothing to do with the functions being generators actually.
