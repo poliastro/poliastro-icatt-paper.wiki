@@ -34,3 +34,11 @@ if __name__ == '__main__':
     t_end = time.process_time()
     print((t_end - t_start), N_CASES / (t_end - t_start))
 ```
+
+---
+
+Thanks to [tracemalloc](https://docs.python.org/3/library/tracemalloc.html), I think I determined that the memory leak is numba's fault:
+
+https://gist.github.com/Juanlu001/8efea95892494cf0e65c
+
+Worth investigating.
